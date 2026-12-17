@@ -1,14 +1,12 @@
 # NMR prediction evaluation
 
-Benchmark of NMR chemical shift predictors (currently ACD/Labs and the nmrshiftdb2 HOSE-code predictor) against measured shifts for 28 small molecules, with a focus on how reliable the comparison is: per-compound scoring, bootstrap uncertainty, and removal of predictions that are lookups of stored data.
-
-Status: ¹³C is scored. ¹H has measured shifts for some compounds but no predictions yet, so it is not scored.
+Benchmark of NMR chemical shift predictors (currently ACD/Labs and the nmrshiftdb2 HOSE-code predictor) against measured shifts for 28 small molecules, with a focus on how reliable the comparison is: per-compound scoring with bootstrapping uncertainty. Focus on 13C, 1H left aside.
 
 ## Quick start
 
 ```bash
 pip install -r requirements.txt
-python analyze.py      # prints all tables (13C, then 1H)
+python analyze.py      # prints all tables (13C, then 1H if data is added)
 python plots.py        # saves figures to figures/ (asks which compounds for the per-compound plot; Enter skips)
 ```
 
@@ -55,15 +53,15 @@ Blank `measured_shift` rows are placeholders to fill from another source.
 
 ## Method and decision rules
 
-- **Primary measured record:** the solvent-labelled record when one exists; otherwise the first listed. Records that look offset by several ppm (some BMRB D₂O records) are excluded and noted.
+- **Primary measured record:** the solvent-labeled record when one exists; otherwise the first listed. Records that look offset by several ppm (some BMRB D2O records) are excluded and noted.
 - **Unit of analysis:** the compound. Each compound's MAE is the mean absolute error over its peaks, and the headline MAE is the mean of those per-compound MAEs.
-- **Shared peaks only:** a peak is scored only if every tool has a prediction for it.
+- **Shared peaks only:** a peak is scored only if every model has a prediction for it.
 - **Signed error (bias):** predicted minus measured. MAE uses its absolute value.
 - **Ambiguous assignments (`swap_group`):** within a group, predictions are rank-matched to the measured values before errors are computed. This can only lower errors, so it is applied in memory only and should be reported as a caveat.
 - **`measured_override`:** keeps the published value in `measured_shift` and the corrected value alongside it.
-- **Lookup removal:** a prediction equal to the measured value (within 1e-6 ppm) is treated as a database lookup rather than a prediction. A peak is dropped for all tools if any tool matches it exactly, so tools stay on the same peaks. Results are reported with and without this step.
+- **Lookup removal:** a prediction equal to the measured value (within 1e-6 ppm) is treated as a database lookup rather than a prediction. A peak is dropped for all models if any model matches it exactly, so models stay on the same peaks. Results are reported with and without this step.
 - **Uncertainty:** bootstrap over compounds (10,000 resamples, seed 0). Peaks are not resampled, because peaks within a molecule are not independent.
-- **Thresholds:** fraction of peaks within 1 ppm (¹³C) or 0.1 ppm (¹H), and the 90th percentile of absolute error.
+- **Thresholds:** fraction of peaks within 1 ppm (13C) or 0.1 ppm (1H), and the 90th percentile of absolute error.
 
 ## Data collection
 
@@ -71,13 +69,12 @@ Shifts and predictions were collected from [nmrshiftdb2](https://nmrshiftdb.nmr.
 
 ## Known limitations
 
-- About 16 to 19 compounds are scorable for ¹³C, so only fairly large differences between tools are detectable.
+- About 16 to 19 compounds are scorable for 13C, so only fairly large differences between models are detectable.
 - HOSE predictions are built from nmrshiftdb2, so scores on compounds from that database are optimistic. The lookup-removal step only catches matches against the primary measured record, not other records of the same atom.
 - Many records have no stated solvent, field or temperature, and the database often lacks J values and integration.
 - Assignments are ambiguous for some near-degenerate carbons; see `swap_group` and `measured_override`.
 - Group labels such as "ring CH" are inferred from shifts and multiplicities, not taken from the database.
 - Some spectrum IDs were inferred where the database page could not be read; see `notes`.
-- SMILES and CAS numbers in `compounds.csv` have not yet been verified against PubChem.
 
 ## Data sources and licensing
 
