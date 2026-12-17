@@ -1,0 +1,339 @@
+peak_id,compound_id,nucleus,atom_label,measured_shift,measured_override,integration,multiplicity,J_Hz,solvent,source_url,pred_mnova,pred_acd,pred_hose,pred_cascade,pred_baseline,swap_group,notes
+C01_H1,C01,1H,CH3 (acetyl),1.97,,,s,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008694) spectrum 20099202,,,,,,,nmrshiftdb atom 2-H; source is a teaching page (chipo.chem.uic.edu); J and integration not given
+C01_H2,C01,1H,OCH2,4.1,,,q,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008694) spectrum 20099202,,,,,,,nmrshiftdb atom 3-H; J and integration not given
+C01_H3,C01,1H,CH3 (ethyl),1.2,,,t,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008694) spectrum 20099202,,,,,,,nmrshiftdb atom 4-H; J and integration not given
+C01_C1,C01,13C,C=O,170.6,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008694) spectrum 20085437,,171.79,170.77,,,,nmrshiftdb atom 1; off-resonance S; other records: dkfz 170.7; Speclib 170.98
+C01_C2,C01,13C,CH3 (acetyl),21.0,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008694) spectrum 20085437,,20.93,20.98,,,,nmrshiftdb atom 2; off-resonance Q; other records: dkfz 20.9; Speclib 21.02
+C01_C3,C01,13C,OCH2,60.3,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008694) spectrum 20085437,,60.79,60.44,,,,nmrshiftdb atom 3; off-resonance T; other records: dkfz 60.4; Speclib 60.6
+C01_C4,C01,13C,CH3 (ethyl),14.2,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008694) spectrum 20085437,,14.23,14.36,,,,nmrshiftdb atom 4; off-resonance Q; other records: dkfz 14.4; Speclib 14.49
+C02_H1,C02,1H,H ortho (C2/C6),7.06,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (toluene entry),,,,,,,"nmrshiftdb ortho/meta/para assignment as listed; multiplicity, J, integration not given"
+C02_H2,C02,1H,H meta (C3/C5),7.14,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (toluene entry),,,,,,,as above
+C02_H3,C02,1H,H para (C4),7.04,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (toluene entry),,,,,,,as above
+C02_H4,C02,1H,CH3,2.3,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (toluene entry),,,,,,,"multiplicity, J, integration not given"
+C02_C1,C02,13C,C1 ipso,137.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (toluene entry),,137.89,137.81,,,,first measured set; other measured records exist
+C02_C2,C02,13C,C2/C6 ortho,129.3,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (toluene entry),,129.21,128.9,,,,first measured set
+C02_C3,C02,13C,C3/C5 meta,128.4,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (toluene entry),,128.54,128.76,,,,first measured set
+C02_C4,C02,13C,C4 para,125.7,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (toluene entry),,125.7,125.48,,,,first measured set
+C02_C5,C02,13C,C7 CH3,21.4,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (toluene entry),,21.19,21.58,,,,first measured set
+C03_C1,C03,13C,C1 C-OMe,159.9,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C03 entry),,159.75,159.9,,,,off-resonance S; first measured set
+C03_C2,C03,13C,C2/C6 ortho,114.1,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C03 entry),,114.12,114.1,,,,off-resonance D; first measured set
+C03_C3,C03,13C,C3/C5 meta,129.5,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C03 entry),,129.59,129.5,,,,off-resonance D; first measured set
+C03_C4,C03,13C,C4 para,120.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C03 entry),,120.78,120.76,,,,off-resonance D; first measured set
+C03_C5,C03,13C,C7 OCH3,55.0,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C03 entry),,55.03,54.91,,,,off-resonance Q; first measured set
+C03_H1,C03,1H,H ortho,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C03_H2,C03,1H,H meta,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C03_H3,C03,1H,H para,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C03_H4,C03,1H,OCH3,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C04_C1,C04,13C,C1 ipso,141.3,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,141.65,141.17,,,,"off-resonance S; first measured set; BMRB D2O 13C record excluded (offset, likely referencing artifact)"
+C04_C2,C04,13C,C2/C6 ortho,127.5,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,127.47,127.32,,,,off-resonance D; first measured set
+C04_C3,C04,13C,C3/C5 meta,128.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,128.8,128.65,,,,off-resonance D; first measured set
+C04_C4,C04,13C,C4 para,127.4,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,127.63,127.37,,,,off-resonance D; first measured set
+C04_C5,C04,13C,C7 CH2,65.1,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,64.8,64.86,,,,off-resonance T; first measured set
+C04_H1,C04,1H,H ortho,7.35,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,,,,,,"300 MHz; ortho/meta/para all listed at 7.35 (likely one aromatic multiplet); multiplicity, J, integration not given"
+C04_H2,C04,1H,H meta,7.35,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,,,,,,"300 MHz; ortho/meta/para all listed at 7.35 (likely one aromatic multiplet); multiplicity, J, integration not given"
+C04_H3,C04,1H,H para,7.35,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,,,,,,"300 MHz; ortho/meta/para all listed at 7.35 (likely one aromatic multiplet); multiplicity, J, integration not given"
+C04_H4,C04,1H,CH2,4.61,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,,,,,,"300 MHz; multiplicity, J, integration not given"
+C04_H5,C04,1H,OH (exchangeable),2.91,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C04 entry),,,,,,,"300 MHz; multiplicity, J, integration not given"
+C05_C1,C05,13C,C1 ipso,137.4,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C05 entry),,137.1,137.25,,,,off-resonance S; first measured set; one experimental record is labelled CDCl3 (Uni Mainz); not confirmed it is this set
+C05_C2,C05,13C,C2/C6 ortho,128.6,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C05 entry),,128.52,128.36,,,,off-resonance D; first measured set
+C05_C3,C05,13C,C3/C5 meta,128.4,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C05 entry),,128.41,128.24,,,,off-resonance D; first measured set
+C05_C4,C05,13C,C4 para,132.9,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C05 entry),,132.73,132.35,,,,off-resonance D; first measured set
+C05_C5,C05,13C,C7 C=O,196.5,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C05 entry),,197.4,196.89,,,,off-resonance S; first measured set
+C05_C6,C05,13C,C8 CH3,27.0,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C05 entry),,26.04,26.36,,,,off-resonance Q; first measured set
+C05_H1,C05,1H,H ortho,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C05_H2,C05,1H,H meta,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C05_H3,C05,1H,H para,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C05_H4,C05,1H,COCH3,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C06_C1,C06,13C,C1/C5 CH ortho to C=O,128.6,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C06 entry),,128.9,128.6,,,,"off-resonance D; first measured set; group labels are our assignment from database atom numbers, multiplicities and shifts"
+C06_C2,C06,13C,C2/C4 CH ortho to CH3,128.9,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C06 entry),,129.4,128.9,,,,off-resonance D; first measured set
+C06_C3,C06,13C,C3 C-CH3,142.7,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C06 entry),,144.0,142.7,,,,off-resonance S; first measured set
+C06_C4,C06,13C,C6 C-C=O,133.4,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C06 entry),,135.4,133.4,,,,off-resonance S; first measured set
+C06_C5,C06,13C,C7 C=O,195.7,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C06 entry),,195.7,195.7,,,,off-resonance S; first measured set
+C06_C6,C06,13C,C8 COCH3,25.6,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C06 entry),,25.6,26.54,,,,off-resonance Q; first measured set
+C06_C7,C06,13C,C9 Ar-CH3,20.9,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C06 entry),,21.15,21.3,,,,off-resonance Q; first measured set
+C06_H1,C06,1H,H ortho to C=O,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C06_H2,C06,1H,H ortho to CH3,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C06_H3,C06,1H,COCH3,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C06_H4,C06,1H,Ar-CH3,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C07_C1,C07,13C,C1 ipso,131.01,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C07 entry),,130.77,130.9,,,,off-resonance S; first measured set; Speclib record; other measured records differ up to ~1 ppm on aromatic CH and swap ortho/meta
+C07_C2,C07,13C,C2/C6 ortho,129.95,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C07 entry),,129.55,129.36,,,,off-resonance D; first measured set
+C07_C3,C07,13C,C3/C5 meta,128.53,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C07 entry),,128.1,128.66,,,,off-resonance D; first measured set
+C07_C4,C07,13C,C4 para,133.13,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C07 entry),,132.45,133.38,,,,off-resonance D; first measured set
+C07_C5,C07,13C,C7 C=O,166.36,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C07 entry),,166.3,166.32,,,,off-resonance S; first measured set
+C07_C6,C07,13C,C8 OCH2,61.02,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C07 entry),,60.8,60.68,,,,off-resonance T; first measured set
+C07_C7,C07,13C,C9 CH3,14.71,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C07 entry),,14.4,14.3,,,,off-resonance Q; first measured set
+C07_H1,C07,1H,H ortho,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C07_H2,C07,1H,H meta,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C07_H3,C07,1H,H para,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C07_H4,C07,1H,OCH2,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C07_H5,C07,1H,CH3,,,,,,,,,,,,,,no 1H spectrum in nmrshiftdb2; fill from another source
+C09_C1,C09,13C,CH ortho to N (C2/C6),120.8,,,,,DMSO-d6,https://nmrshiftdb.nmr.uni-koeln.de (C09 entry; Koln),,123.4,120.8,,,,db atom 1/5; off-res D; Koln record; other record: Mainz 123.4 (equals ACD exactly)
+C09_C2,C09,13C,CH ortho to O (C3/C5),115.0,,,,,DMSO-d6,https://nmrshiftdb.nmr.uni-koeln.de (C09 entry; Koln),,116.2,115.0,,,,db atom 2/4; off-res D; Koln record; other record: Mainz 116.2 (equals ACD exactly)
+C09_C3,C09,13C,C-OH,153.13,,,,,DMSO-d6,https://nmrshiftdb.nmr.uni-koeln.de (C09 entry; Koln),,155.3,153.13,,,,db atom 3; off-res S; Koln record; other record: Mainz 155.3 (equals ACD exactly)
+C09_C4,C09,13C,C-N,131.8,,,,,DMSO-d6,https://nmrshiftdb.nmr.uni-koeln.de (C09 entry; Koln),,131.6,131.8,,,,db atom 6; off-res S; Koln record; other record: Mainz 131.6 (equals ACD exactly)
+C09_C5,C09,13C,C=O,167.5,,,,,DMSO-d6,https://nmrshiftdb.nmr.uni-koeln.de (C09 entry; Koln),,171.4,167.5,,,,db atom 7; off-res S; Koln record; other record: Mainz 171.4 (equals ACD exactly)
+C09_C6,C09,13C,CH3,23.7,,,,,DMSO-d6,https://nmrshiftdb.nmr.uni-koeln.de (C09 entry; Koln),,23.5,23.7,,,,db atom 8; off-res Q; Koln record; other record: Mainz 23.5 (equals ACD exactly)
+C09_H1,C09,1H,H ortho to N,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C09_H2,C09,1H,H ortho to O,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C09_H3,C09,1H,CH3,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C09_H4,C09,1H,NH (exchangeable),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C09_H5,C09,1H,OH (exchangeable),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C10_C1,C10,13C,ring C-COOH (S),123.4,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C10 entry; Koln),,122.2,123.13,,,,db atom 1; off-res S; Koln record; Speclib record 122.26; ACD equals Mainz-1 record exactly
+C10_C2,C10,13C,ring CH (db2),132.2,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C10 entry; Koln),,132.5,132.17,,,,db atom 2; off-res D; Koln record; Speclib record 132.51
+C10_C3,C10,13C,ring CH (db3),126.0,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C10 entry; Koln),,126.1,125.98,,,,db atom 3; off-res D; Koln record; Speclib record 126.17
+C10_C4,C10,13C,ring CH (db4),134.0,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C10 entry; Koln),,134.8,134.17,,,,db atom 4; off-res D; Koln record; Speclib record 134.90
+C10_C5,C10,13C,ring CH (db5),123.7,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C10 entry; Koln),,122.3,123.48,,,,db atom 5; off-res D; Koln record; Speclib record 124.01
+C10_C6,C10,13C,ring C-OAc (S),150.9,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C10 entry; Koln),,151.3,150.95,,,,db atom 6; off-res S; Koln record; Speclib record 151.28
+C10_C7,C10,13C,C=O (db7; COOH vs ester unassigned),167.3,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C10 entry; Koln),,170.0,168.5,,,a,"db atom 7; off-res S; Koln record; db7 spans 167.3-170.2 across records; Koln is the only record with db7 < db8 (gap -2.7); COOH vs ester unassigned, rank-matched with db8; Speclib 170.20"
+C10_C8,C10,13C,C=O (db8; COOH vs ester unassigned),170.0,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C10 entry; Koln),,169.7,169.18,,,a,"db atom 8; off-res S; Koln record; db8 spans 165.6-170.0 across records; COOH vs ester unassigned, rank-matched with db7; Speclib 169.76"
+C10_C9,C10,13C,CH3,21.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C10 entry; Koln),,21.0,21.01,,,,db atom 9; off-res Q; Koln record; Speclib record 20.99
+C10_H1,C10,1H,ring H (a),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C10_H2,C10,1H,ring H (b),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C10_H3,C10,1H,ring H (c),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C10_H4,C10,1H,ring H (d),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C10_H5,C10,1H,CH3,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C10_H6,C10,1H,COOH (exchangeable),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C11_C1,C11,13C,CH (isobutyl),30.25,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,30.15,30.12,,,,db atom 3; off-res D; SDBS record
+C11_C2,C11,13C,CH2 (benzylic),45.11,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,45.15,45.27,,,a,"db atom 4; off-res T; SDBS record; db4/db7 near-degenerate (SDBS 45.11/45.08, RUB 45.12/45.01, Mainz reversed 44.7/44.8); rank-matched with db7"
+C11_C3,C11,13C,ring C-CH2,140.93,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,141.01,140.43,,,,db atom 5; off-res S; SDBS record
+C11_C4,C11,13C,ring C-CH(CH3),137.02,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,138.46,138.01,,,,db atom 6; off-res S; SDBS record
+C11_C5,C11,13C,CH-COOH,45.08,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,45.1,44.91,,,a,"db atom 7; off-res D; SDBS record; near-degenerate with db4, rank-matched"
+C11_C6,C11,13C,(CH3)2 isobutyl,22.47,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,22.3,22.4,,,,db atom 8/9; off-res Q; SDBS record
+C11_C7,C11,13C,ring CH (pair 1),129.47,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,129.27,129.38,,,,db atom 10/11; off-res D; SDBS record
+C11_C8,C11,13C,ring CH (pair 2),127.3,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,127.44,127.34,,,,db atom 12/13; off-res D; SDBS record
+C11_C9,C11,13C,CH3 (on CH-COOH),18.15,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,18.1,18.57,,,,db atom 14; off-res Q; SDBS record
+C11_C10,C11,13C,COOH,181.35,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C11 entry; SDBS),,180.9,180.88,,,,db atom 15; off-res S; SDBS record
+C11_H1,C11,1H,ring H (pair 1),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C11_H2,C11,1H,ring H (pair 2),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C11_H3,C11,1H,CH2,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C11_H4,C11,1H,CH (isobutyl),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C11_H5,C11,1H,(CH3)2,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C11_H6,C11,1H,CH-COOH,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C11_H7,C11,1H,CH3 (on CH-COOH),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C11_H8,C11,1H,COOH (exchangeable),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_C1,C12,13C,CH(CH3)COOH,45.29,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,45.92,42.39,,,,db atom 4; off-res D; SDBS record
+C12_C2,C12,13C,"ring C (S, db5)",134.83,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,134.46,133.6,,,,db atom 5; off-res S; SDBS record
+C12_C3,C12,13C,"ring C (S, db6)",128.86,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,128.84,133.25,,,,db atom 6; off-res S; SDBS record; HOSE off by >3 ppm
+C12_C4,C12,13C,"ring C (S, db7)",133.79,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,133.7,132.57,,,,db atom 7; off-res S; SDBS record
+C12_C5,C12,13C,ring CH (db8),126.18,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,126.2,123.1,,,,db atom 8; off-res D; SDBS record; HOSE off by >3 ppm
+C12_C6,C12,13C,ring CH (db9),126.14,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,126.89,127.3,,,,db atom 9; off-res D; SDBS record
+C12_C7,C12,13C,ring CH (db10),127.22,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,127.01,127.09,,,,db atom 10; off-res D; SDBS record
+C12_C8,C12,13C,CH3 (on CH),18.1,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,18.33,17.74,,,,db atom 11; off-res Q; SDBS record
+C12_C9,C12,13C,ring CH (db12),129.29,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,129.37,129.72,,,,db atom 12; off-res D; SDBS record
+C12_C10,C12,13C,ring CH ortho to OMe (db13),105.55,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,105.61,106.9,,,,db atom 13; off-res D; SDBS record
+C12_C11,C12,13C,ring C-OMe,157.66,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,157.26,156.7,,,,db atom 14; off-res S; SDBS record
+C12_C12,C12,13C,COOH,181.05,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,180.11,180.66,,,,db atom 15; off-res S; SDBS record
+C12_C13,C12,13C,ring CH (db16),119.02,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,118.9,118.64,,,,db atom 16; off-res D; SDBS record
+C12_C14,C12,13C,OCH3,55.26,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C12 entry; SDBS),,55.28,55.2,,,,db atom 17; off-res Q; SDBS record
+C12_H1,C12,1H,ring H (a),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_H2,C12,1H,ring H (b),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_H3,C12,1H,ring H (c),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_H4,C12,1H,ring H (d),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_H5,C12,1H,ring H (e),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_H6,C12,1H,ring H (f),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_H7,C12,1H,CH,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_H8,C12,1H,CH3,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_H9,C12,1H,OCH3,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C12_H10,C12,1H,COOH (exchangeable),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C14_C1,C14,13C,quaternary C=O/C (db1),155.32,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,155.72,154.85,,,,db atom 1; off-res S; SDBS record; 125 MHz rec 154.4; BMRB excluded (referencing offset)
+C14_C2,C14,13C,quaternary C (db3),148.67,151.66,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,151.88,151.35,,,,"db atom 3; off-res S; measured_shift is SDBS as published; override = majority order (4 of 5 records, ACD, HOSE have db3 > db5); 125 MHz rec 151.1; BMRB excluded (referencing offset)"
+C14_C3,C14,13C,quaternary C (db5),151.66,148.67,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,149.01,147.8,,,,db atom 5; off-res S; measured_shift is SDBS as published; override = majority order (see db3); 125 MHz rec 148.1; BMRB excluded (referencing offset)
+C14_C4,C14,13C,C5 quaternary (db6),107.51,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,107.89,107.2,,,,db atom 6; off-res S; SDBS record; 125 MHz rec 106.6; BMRB excluded (referencing offset)
+C14_C5,C14,13C,C8-H,141.57,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,142.69,143.55,,,,db atom 8; off-res D; SDBS record; 125 MHz rec 142.8; BMRB excluded (referencing offset)
+C14_C6,C14,13C,N-CH3 (db10),29.7,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,27.67,28.6,,,b,"db atom 10; off-res Q; SDBS record; db10/11 order splits 2 vs 2 across records (10>11: 125 MHz 29.4/27.5, SDBS 29.7/27.88; 10<11: unlabelled 27.8/29.6, Koln 27.87/30.14); ACD follows 10<11, HOSE is a tie (28.6/28.55); rank-matched; BMRB excluded (both 32.517, referencing offset)"
+C14_C7,C14,13C,N-CH3 (db11),27.88,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,29.47,28.55,,,b,"db atom 11; off-res Q; SDBS record; db10/11 order splits 2 vs 2 across records (10>11: 125 MHz 29.4/27.5, SDBS 29.7/27.88; 10<11: unlabelled 27.8/29.6, Koln 27.87/30.14); ACD follows 10<11, HOSE is a tie (28.6/28.55); rank-matched; BMRB excluded (both 32.517, referencing offset)"
+C14_C8,C14,13C,N-CH3 (db12),33.57,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,33.82,33.3,,,,db atom 12; off-res Q; SDBS record; 125 MHz rec 33.1; BMRB excluded (referencing offset)
+C14_H1,C14,1H,C8-H,7.527,,,s,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,,,,,,DMSO-d6 (Koln) 7.99; D2O (BMRB) 7.875; integration not given
+C14_H2,C14,1H,N-CH3 (db10),3.574,,,s,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,,,,,,"DMSO-d6 (Koln) 3.20; D2O (BMRB) 3.397; 1H 10/11 order in each source matches that source's 13C order (Koln 1H flips, inferred); integration not given"
+C14_H3,C14,1H,N-CH3 (db11),3.395,,,s,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,,,,,,DMSO-d6 (Koln) 3.39; D2O (BMRB) 3.397 (identical to db10 in D2O); see db10; integration not given
+C14_H4,C14,1H,N-CH3 (db12),3.999,,,s,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (C14 entry; SDBS),,,,,,,DMSO-d6 3.87; D2O 3.878; integration not given
+C15_C1,C15,13C,CH (db1),137.0,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; Mainz),,136.73,137.0,,,,db atom 1; off-res D; Mainz record; HOSE equals measured exactly; BMRB D2O 139.15
+C15_C2,C15,13C,CH (db2),124.9,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; Mainz),,125.27,124.9,,,,db atom 2; off-res D; Mainz record; HOSE equals measured exactly; BMRB D2O 126.92
+C15_C3,C15,13C,CH (db3),148.3,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; Mainz),,151.19,148.3,,,a,db atom 3; off-res D; Mainz record; HOSE equals measured exactly; BMRB D2O 154.53; ACD order opposite to measured
+C15_C4,C15,13C,CH (db4),152.5,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; Mainz),,150.05,152.5,,,a,db atom 4; off-res D; Mainz record; HOSE equals measured exactly; BMRB D2O 150.34; ACD order opposite to measured
+C15_C5,C15,13C,C3 (C-CONH2),129.6,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; Mainz),,130.23,129.6,,,,db atom 5; off-res S; Mainz record; HOSE equals measured exactly; BMRB D2O 131.94
+C15_C6,C15,13C,C=O,170.6,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; Mainz),,169.71,170.6,,,,db atom 6; off-res S; Mainz record; HOSE equals measured exactly; BMRB D2O 173.38
+C15_H1,C15,1H,CH (db1),8.249,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; ),,,,,,,"BMRB D2O 8.211; multiplicity, J, integration not given"
+C15_H2,C15,1H,CH (db2),7.527,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; ),,,,,,,"BMRB D2O 7.567; multiplicity, J, integration not given"
+C15_H3,C15,1H,CH (db3),8.735,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; ),,,,,,,"BMRB D2O 8.686; 1H db3/db4 vs 13C db3/db4 pairing looks swapped; multiplicity, J, integration not given"
+C15_H4,C15,1H,CH (db4),9.081,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C15 entry; ),,,,,,,"BMRB D2O 8.894; see db3; multiplicity, J, integration not given"
+C15_H5,C15,1H,NH2 (exchangeable),,,,,,,,,,,,,,"db atom 8 lists 8.220 and 7.670; source of each not stated, left blank"
+C16_C1,C16,13C,CH ortho to N,120.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C16 entry; nmrshiftdb2),,,,,,,"db atom 1/5; off-res D; measured only, no predictions in entry"
+C16_C2,C16,13C,CH ortho to O,114.1,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C16 entry; nmrshiftdb2),,,,,,,"db atom 2/4; off-res D; measured only, no predictions in entry"
+C16_C3,C16,13C,C-OEt,154.5,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C16 entry; nmrshiftdb2),,,,,,,"db atom 3; off-res S; measured only, no predictions in entry"
+C16_C4,C16,13C,C-N,132.3,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C16 entry; nmrshiftdb2),,,,,,,"db atom 6; off-res S; measured only, no predictions in entry"
+C16_C5,C16,13C,C=O,167.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C16 entry; nmrshiftdb2),,,,,,,"db atom 7; off-res S; measured only, no predictions in entry"
+C16_C6,C16,13C,COCH3,23.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C16 entry; nmrshiftdb2),,,,,,,"db atom 8; off-res Q; measured only, no predictions in entry"
+C16_C7,C16,13C,OCH2,63.1,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C16 entry; nmrshiftdb2),,,,,,,"db atom 9; off-res T; measured only, no predictions in entry"
+C16_C8,C16,13C,CH3 (ethyl),14.7,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (C16 entry; nmrshiftdb2),,,,,,,"db atom 10; off-res Q; measured only, no predictions in entry"
+C16_H1,C16,1H,H ortho to N,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C16_H2,C16,1H,H ortho to O,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C16_H3,C16,1H,NH (exchangeable),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C16_H4,C16,1H,OCH2,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C16_H5,C16,1H,CH3 (ethyl),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C16_H6,C16,1H,COCH3,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C17_C1,C17,13C,ring CH-CH3 (db1),31.7,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,30.09,31.81,,,,db atom 1; off-res D; dkfz CDCl3 record; labels inferred from shifts
+C17_C2,C17,13C,ring CH2 next to CH-OH (db2),45.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,43.0,45.39,,,,db atom 2; off-res T
+C17_C3,C17,13C,CH-OH (db3),71.3,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,70.03,71.07,,,,db atom 3; off-res D
+C17_C4,C17,13C,ring CH-iPr (db4),50.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,49.29,50.27,,,,db atom 4; off-res D
+C17_C5,C17,13C,ring CH2 (db5),23.2,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,22.67,23.37,,,,db atom 5; off-res T
+C17_C6,C17,13C,ring CH2 (db6),34.6,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,33.3,34.83,,,,db atom 6; off-res T
+C17_C7,C17,13C,ring CH3 (db7),22.2,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,21.46,22.26,,,,db atom 7; off-res Q
+C17_C8,C17,13C,iPr CH (db8),25.7,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,26.27,25.76,,,,db atom 8; off-res D
+C17_C9,C17,13C,iPr CH3 (db9),16.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,20.99,18.54,,,a,"db atom 9; off-res Q; db9/10 order flips: unlabelled rec 10038276 has 21.0/16.0, dkfz 16.1/21.1; ACD follows 10038276; HOSE tie; rank-matched"
+C17_C10,C17,13C,iPr CH3 (db10),21.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 10014489; dkfz),,17.96,18.54,,,a,db atom 10; off-res Q; see db9; rank-matched
+C17_H1,C17,1H,ring CH-CH3 H (db1),1.44,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"multiplicity, J, integration not given"
+C17_H2,C17,1H,"ring CH2 H (db2, a)",1.97,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C17_H3,C17,1H,"ring CH2 H (db2, b)",0.98,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C17_H4,C17,1H,CH-OH H (db3),3.42,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"multiplicity, J, integration not given"
+C17_H5,C17,1H,ring CH-iPr H (db4),1.12,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"multiplicity, J, integration not given"
+C17_H6,C17,1H,"ring CH2 H (db5, a)",1.64,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C17_H7,C17,1H,"ring CH2 H (db5, b)",1.0,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C17_H8,C17,1H,"ring CH2 H (db6, a)",1.67,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C17_H9,C17,1H,"ring CH2 H (db6, b)",0.88,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C17_H10,C17,1H,ring CH3 (db7),0.94,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"multiplicity, J, integration not given"
+C17_H11,C17,1H,iPr CH H (db8),2.18,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"multiplicity, J, integration not given"
+C17_H12,C17,1H,iPr CH3 (db9),0.84,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"multiplicity, J, integration not given"
+C17_H13,C17,1H,iPr CH3 (db10),0.96,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008950; spectrum 20000700; 500 MHz, multiplet-edited HSQC assignment)",,,,,,,"multiplicity, J, integration not given"
+C17_H14,C17,1H,OH (exchangeable),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C18_C1,C18,13C,C1 quaternary bridgehead (db1),57.7,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,57.49,57.41,,,,db atom 1; off-res S; ChiuZ CDCl3 175 MHz record (lists no multiplicities; off-res from other records)
+C18_C2,C18,13C,C2 C=O (db2),219.8,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,218.4,217.67,,,,db atom 2; off-res S
+C18_C3,C18,13C,CH2 alpha to C=O (db3),43.3,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,43.39,43.17,,,a,db atom 3; off-res T; db3/4 order splits 2 vs 2 across measured records; rank-matched
+C18_C4,C18,13C,CH bridgehead (db4),43.0,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,43.55,43.11,,,a,db atom 4; off-res D; see db3; rank-matched
+C18_C5,C18,13C,CH2 (db5),27.0,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,27.19,27.16,,,,db atom 5; off-res T
+C18_C6,C18,13C,CH2 (db6),29.9,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,30.06,30.04,,,,db atom 6; off-res T
+C18_C7,C18,13C,C7 quaternary CMe2 (db7),46.8,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,46.7,46.67,,,,db atom 7; off-res S
+C18_C8,C18,13C,CH3 (db8),18.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,19.21,19.4,,,,db atom 8; off-res Q; ChiuZ 18.1 vs 19.1-19.8 in other records; db8/9 order flips in 10037768
+C18_C9,C18,13C,CH3 (db9),19.8,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,19.8,19.4,,,,db atom 9; off-res Q
+C18_C10,C18,13C,CH3 on C1 (db10),9.3,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258118; ChiuZ 2013),,9.36,9.39,,,,db atom 10; off-res Q
+C18_H1,C18,1H,"CH2 H (db3, a)",2.338,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"diastereotopic pair, order as listed; multiplicity, J, integration not given"
+C18_H2,C18,1H,"CH2 H (db3, b)",1.831,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C18_H3,C18,1H,CH bridgehead H (db4),2.075,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"multiplicity, J, integration not given"
+C18_H4,C18,1H,"CH2 H (db5, a)",1.936,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C18_H5,C18,1H,"CH2 H (db5, b)",1.325,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C18_H6,C18,1H,"CH2 H (db6, a)",1.667,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C18_H7,C18,1H,"CH2 H (db6, b)",1.39,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"diastereotopic pair; multiplicity, J, integration not given"
+C18_H8,C18,1H,CH3 (db8),0.821,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"ChiuZ HSQC list gives 0.94 to db8 and 0.81 to db9, opposite to its 1H table; multiplicity, J, integration not given"
+C18_H9,C18,1H,CH3 (db9),0.944,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"see db8; multiplicity, J, integration not given"
+C18_H10,C18,1H,CH3 (db10),0.898,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 20253146; spectrum 20258318; ChiuZ, 700 MHz, 298 K)",,,,,,,"multiplicity, J, integration not given"
+C19_C1,C19,13C,ring C= with CH3 (db1),135.4,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,135.23,135.37,,,,db atom 1; off-res S; dkfz CDCl3 313 K 23 MHz record
+C19_C2,C19,13C,C2 C=O (db2),198.4,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,197.97,198.87,,,,db atom 2; off-res S
+C19_C3,C19,13C,ring CH2 (db3),43.2,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,42.83,43.14,,,,db atom 3; off-res T; all 4 measured records have db3 > db4; ACD has 42.83 < 42.85 (near tie)
+C19_C4,C19,13C,ring CH (db4),42.7,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,42.85,42.56,,,,db atom 4; off-res D
+C19_C5,C19,13C,ring CH2 (db5),31.4,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,31.23,31.28,,,,db atom 5; off-res T
+C19_C6,C19,13C,ring =CH (db6),144.0,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,143.93,144.21,,,,db atom 6; off-res D
+C19_C7,C19,13C,ring CH3 (db7),15.7,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,15.43,15.58,,,,db atom 7; off-res Q
+C19_C8,C19,13C,isopropenyl C= (db8),146.8,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,147.0,146.89,,,,db atom 8; off-res S
+C19_C9,C19,13C,=CH2 (db9),110.5,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,110.34,110.37,,,,db atom 9; off-res T
+C19_C10,C19,13C,isopropenyl CH3 (db10),20.5,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 10014191; dkfz),,20.27,20.39,,,,db atom 10; off-res Q
+C19_H1,C19,1H,ring CH2 (db3),,,,,,,,,,,,,,blank in BMRB record; split into two rows if diastereotopic data added; no 1H measurement in nmrshiftdb2; fill from another source
+C19_H2,C19,1H,ring CH H (db4),2.689,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 80128907; BMRB, 500 MHz, 298 K)",,,,,,,"multiplicity, J, integration not given"
+C19_H3,C19,1H,ring CH2 (db5),,,,,,,,,,,,,,blank in BMRB record; split into two rows if diastereotopic data added; no 1H measurement in nmrshiftdb2; fill from another source
+C19_H4,C19,1H,ring =CH H (db6),6.758,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 80128907; BMRB, 500 MHz, 298 K)",,,,,,,"multiplicity, J, integration not given"
+C19_H5,C19,1H,ring CH3 (db7),1.788,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 80128907; BMRB, 500 MHz, 298 K)",,,,,,,"multiplicity, J, integration not given"
+C19_H6,C19,1H,=CH2 (db9),,,,,,,,,,,,,,blank in BMRB record; split into two rows if data added; no 1H measurement in nmrshiftdb2; fill from another source
+C19_H7,C19,1H,isopropenyl CH3 (db10),1.754,,,,,CDCl3,"https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008722; spectrum 80128907; BMRB, 500 MHz, 298 K)",,,,,,,"multiplicity, J, integration not given"
+C20_C1,C20,13C,iPr CH3 (db1),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,22.78,22.7,,,,db atom 1; off-res Q; no measured spectrum; preds from entry 60030232 (no stereo); program of own column inferred as ACD
+C20_C2,C20,13C,iPr CH (db2),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,49.0,48.4,,,,db atom 2; off-res D
+C20_C3,C20,13C,iPr CH3 (db3),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,22.78,22.7,,,,db atom 3; off-res Q
+C20_C4,C20,13C,NCH2 (db5),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,49.7,43.1,,,,db atom 5; off-res T; HOSE 43.1 here vs 50.55 in the stereo entry 60025561
+C20_C5,C20,13C,CH-OH (db6),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,68.7,68.73,,,,db atom 6; off-res D
+C20_C6,C20,13C,OCH2 (db8),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,70.9,72.37,,,,db atom 8; off-res T
+C20_C7,C20,13C,naphthyl C-O (db10),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,154.5,154.35,,,,db atom 10; off-res S
+C20_C8,C20,13C,naphthyl CH ortho to O (db11),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,104.9,104.9,,,,db atom 11; off-res D
+C20_C9,C20,13C,naphthyl CH (db12),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,125.79,125.7,,,,db atom 12; off-res D
+C20_C10,C20,13C,naphthyl CH (db13),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,120.64,121.19,,,,db atom 13; off-res D
+C20_C11,C20,13C,naphthyl C ring fusion (db14),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,134.44,134.45,,,,db atom 14; off-res S
+C20_C12,C20,13C,naphthyl CH (db15),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,127.2,127.54,,,,db atom 15; off-res D
+C20_C13,C20,13C,naphthyl CH (db16),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,126.44,126.54,,,,db atom 16; off-res D
+C20_C14,C20,13C,naphthyl CH (db17),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,125.25,125.6,,,,db atom 17; off-res D
+C20_C15,C20,13C,naphthyl CH (db18),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,121.86,121.75,,,,db atom 18; off-res D
+C20_C16,C20,13C,naphthyl C ring fusion (db19),,,,,,,https://nmrshiftdb.nmr.uni-koeln.de (molecule 60030232; prediction only),,125.27,125.6,,,,db atom 19; off-res S; db19 listed S in one prediction table and D in the other; S required by the formula
+C20_H1,C20,1H,iPr CH3 (a),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H2,C20,1H,iPr CH3 (b),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H3,C20,1H,iPr CH,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H4,C20,1H,NCH2,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H5,C20,1H,CH-OH,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H6,C20,1H,OCH2,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H7,C20,1H,naphthyl H (a),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H8,C20,1H,naphthyl H (b),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H9,C20,1H,naphthyl H (c),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H10,C20,1H,naphthyl H (d),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H11,C20,1H,naphthyl H (e),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H12,C20,1H,naphthyl H (f),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H13,C20,1H,naphthyl H (g),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H14,C20,1H,NH (exchangeable),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C20_H15,C20,1H,OH (exchangeable),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C22_C1,C22,13C,C5 quaternary (db1),70.11,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10021980; spectrum 10060268; ocmainz in-house),,,,,,,db atom 1; off-res S; ocmainz in-house record 10060268; conditions unreported
+C22_C2,C22,13C,C=O (db2),155.81,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10021980; spectrum 10060268; ocmainz in-house),,,,,,,db atom 2; off-res S
+C22_C3,C22,13C,C=O (db3),174.63,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10021980; spectrum 10060268; ocmainz in-house),,,,,,,db atom 3; off-res S
+C22_C4,C22,13C,phenyl ipso (db4/5),139.82,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10021980; spectrum 10060268; ocmainz in-house),,,,,,,db atom 4; off-res S; two equivalent phenyls collapsed
+C22_C5,C22,13C,phenyl ortho (db6/10/11/15),126.45,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10021980; spectrum 10060268; ocmainz in-house),,,,,,,db atom 6; off-res D
+C22_C6,C22,13C,phenyl meta (db7/9/12/14),128.34,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10021980; spectrum 10060268; ocmainz in-house),,,,,,,db atom 7; off-res D
+C22_C7,C22,13C,phenyl para (db8/13),127.87,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10021980; spectrum 10060268; ocmainz in-house),,,,,,,db atom 8; off-res D
+C22_H1,C22,1H,phenyl H ortho,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C22_H2,C22,1H,phenyl H meta,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C22_H3,C22,1H,phenyl H para,,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C22_H4,C22,1H,"NH (a, exchangeable)",,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C22_H5,C22,1H,"NH (b, exchangeable)",,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C23_C1,C23,13C,C-CH3 (db1),133.4,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 10050134; dkfz),,,,,,,db atom 1; off-res S; dkfz CDCl3 record; ocmainz record is 133.5
+C23_C2,C23,13C,C-NO2 (db2),149.5,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 10050134; dkfz),,,,,,,db atom 2; off-res S
+C23_C3,C23,13C,CH ortho to NO2 (db3),124.5,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 10050134; dkfz),,,,,,,db atom 3; off-res D
+C23_C4,C23,13C,CH (db4),127.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 10050134; dkfz),,,,,,,db atom 4; off-res D; ocmainz 126.9
+C23_C5,C23,13C,CH (db5),133.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 10050134; dkfz),,,,,,,db atom 5; off-res D
+C23_C6,C23,13C,CH (db6),132.8,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 10050134; dkfz),,,,,,,db atom 6; off-res D
+C23_C7,C23,13C,CH3 (db7),20.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 10050134; dkfz),,,,,,,db atom 7; off-res Q; ocmainz 20.4
+C23_H1,C23,1H,H ortho to NO2 (db3),7.931,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 30133188; SDBS),,,,,,,"multiplicity, J, integration not given"
+C23_H2,C23,1H,H (db4),7.33,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 30133188; SDBS),,,,,,,"db4 and db6 both 7.330; multiplicity, J, integration not given"
+C23_H3,C23,1H,H (db5),7.487,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 30133188; SDBS),,,,,,,"multiplicity, J, integration not given"
+C23_H4,C23,1H,H (db6),7.33,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 30133188; SDBS),,,,,,,"multiplicity, J, integration not given"
+C23_H5,C23,1H,CH3 (db7),2.573,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10019745; spectrum 30133188; SDBS),,,,,,,"multiplicity, J, integration not given"
+C24_C1,C24,13C,CH (db1),123.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 20084696; unreadable),,,,,,,db atom 1; off-res D; 13C 20084696; source and solvent unreadable
+C24_C2,C24,13C,C-NO2 (db2),148.2,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 20084696; unreadable),,,,,,,db atom 2; off-res S
+C24_C3,C24,13C,CH (db3),120.6,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 20084696; unreadable),,,,,,,db atom 3; off-res D
+C24_C4,C24,13C,CH (db4),129.0,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 20084696; unreadable),,,,,,,db atom 4; off-res D
+C24_C5,C24,13C,CH (db5),135.3,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 20084696; unreadable),,,,,,,db atom 5; off-res D
+C24_C6,C24,13C,C-CH3 (db6),139.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 20084696; unreadable),,,,,,,db atom 6; off-res S
+C24_C7,C24,13C,CH3 (db7),21.2,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 20084696; unreadable),,,,,,,db atom 7; off-res Q
+C24_H1,C24,1H,H (db1),7.979,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 30132636; SDBS),,,,,,,"multiplicity, J, integration not given"
+C24_H2,C24,1H,H (db3),7.964,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 30132636; SDBS),,,,,,,"multiplicity, J, integration not given"
+C24_H3,C24,1H,H (db4),7.367,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 30132636; SDBS),,,,,,,"multiplicity, J, integration not given"
+C24_H4,C24,1H,H (db5),7.431,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 30132636; SDBS),,,,,,,"multiplicity, J, integration not given"
+C24_H5,C24,1H,CH3 (db7),2.47,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20035487; spectrum 30132636; SDBS),,,,,,,"multiplicity, J, integration not given"
+C25_C1,C25,13C,quaternary C (db1),146.2,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10015969; spectrum 49912; dkfz),,,,,,,"db atom 1; off-res S; dkfz CDCl3 record 49912; db1/db4 order differs across records (49913 1>4, 20084697 1<4)"
+C25_C2,C25,13C,CH ortho to CH3 (db2/6),130.0,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10015969; spectrum 49912; dkfz),,,,,,,db atom 2; off-res D
+C25_C3,C25,13C,CH ortho to NO2 (db3/5),123.5,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10015969; spectrum 49912; dkfz),,,,,,,db atom 3; off-res D
+C25_C4,C25,13C,quaternary C (db4),146.2,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10015969; spectrum 49912; dkfz),,,,,,,db atom 4; off-res S; see db1
+C25_C5,C25,13C,CH3 (db7),21.4,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10015969; spectrum 49912; dkfz),,,,,,,db atom 7; off-res Q
+C25_H1,C25,1H,H ortho to CH3 (db2/6),7.269,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10015969; spectrum 30132967; SDBS),,,,,,,"multiplicity, J, integration not given"
+C25_H2,C25,1H,H ortho to NO2 (db3/5),8.046,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10015969; spectrum 30132967; SDBS),,,,,,,"multiplicity, J, integration not given"
+C25_H3,C25,1H,CH3 (db7),2.46,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10015969; spectrum 30132967; SDBS),,,,,,,"multiplicity, J, integration not given"
+C26_C1,C26,13C,C2 C-CH3 (db1),158.4,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008743; spectrum 10014218; dkfz),,158.29,157.37,,,,db atom 1; off-res S; dkfz CDCl3 313 K record; ocmainz 156.6 (1.8 ppm lower); ACD agrees with dkfz
+C26_C2,C26,13C,C3 CH (db2),123.2,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008743; spectrum 10014218; dkfz),,122.96,123.09,,,,db atom 2; off-res D
+C26_C3,C26,13C,C4 CH (db3),136.1,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008743; spectrum 10014218; dkfz),,135.97,135.99,,,,db atom 3; off-res D
+C26_C4,C26,13C,C5 CH (db4),120.7,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008743; spectrum 10014218; dkfz),,120.75,120.64,,,,db atom 4; off-res D
+C26_C5,C26,13C,C6 CH (db5),149.2,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008743; spectrum 10014218; dkfz),,149.1,149.31,,,,db atom 5; off-res D
+C26_C6,C26,13C,CH3 (db6),24.4,,,,,CDCl3,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008743; spectrum 10014218; dkfz),,23.55,24.34,,,,db atom 6; off-res Q
+C26_H1,C26,1H,H (db2),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C26_H2,C26,1H,H (db3),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C26_H3,C26,1H,H (db4),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C26_H4,C26,1H,H (db5),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C26_H5,C26,1H,CH3 (db6),,,,,,,,,,,,,,no 1H measurement in nmrshiftdb2; fill from another source
+C27_C1,C27,13C,C4 CH (db1),136.4,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 20078660; unreadable),,136.42,136.4,,,,db atom 1; off-res D; 13C 20078660; source and solvent unreadable; HOSE equals measured on all 6 carbons
+C27_C2,C27,13C,C5 CH (db2),123.2,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 20078660; unreadable),,123.23,123.2,,,,db atom 2; off-res D
+C27_C3,C27,13C,C6 CH (db3),146.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 20078660; unreadable),,146.82,146.8,,,,db atom 3; off-res D
+C27_C4,C27,13C,C2 CH (db4),151.9,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 20078660; unreadable),,150.06,151.9,,,,db atom 4; off-res D
+C27_C5,C27,13C,C3 C-CH3 (db5),133.1,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 20078660; unreadable),,133.05,133.1,,,,db atom 5; off-res S
+C27_C6,C27,13C,CH3 (db6),18.3,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 20078660; unreadable),,18.19,18.3,,,,db atom 6; off-res Q
+C27_H1,C27,1H,H (db1),7.457,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 30133187; SDBS),,,,,,,"multiplicity, J, integration not given"
+C27_H2,C27,1H,H (db2),7.161,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 30133187; SDBS),,,,,,,"multiplicity, J, integration not given"
+C27_H3,C27,1H,H (db3),8.42,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 30133187; SDBS),,,,,,,"multiplicity, J, integration not given"
+C27_H4,C27,1H,H (db4),8.44,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 30133187; SDBS),,,,,,,"multiplicity, J, integration not given"
+C27_H5,C27,1H,CH3 (db6),2.32,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 20027594; spectrum 30133187; SDBS),,,,,,,"multiplicity, J, integration not given"
+C28_C1,C28,13C,C2/C6 CH (db1/5),149.5,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008745; spectrum 10014220; dkfz),,149.43,149.61,,,,"db atom 1; off-res D; dkfz record 10014220 (ID by elimination, conditions unreadable); other records 149.5, 149.80"
+C28_C2,C28,13C,C3/C5 CH (db2/4),124.6,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008745; spectrum 10014220; dkfz),,124.63,124.65,,,,db atom 2; off-res D
+C28_C3,C28,13C,C4 C-CH3 (db3),147.0,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008745; spectrum 10014220; dkfz),,147.06,146.84,,,,"db atom 3; off-res S; other records 146.6, 146.95"
+C28_C4,C28,13C,CH3 (db6),20.8,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008745; spectrum 10014220; dkfz),,20.48,20.65,,,,db atom 6; off-res Q
+C28_H1,C28,1H,H ortho to N (db1/5),8.463,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008745; spectrum 30133305; SDBS),,,,,,,"multiplicity, J, integration not given"
+C28_H2,C28,1H,H meta to N (db2/4),7.104,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008745; spectrum 30133305; SDBS),,,,,,,"multiplicity, J, integration not given"
+C28_H3,C28,1H,CH3 (db6),2.349,,,,,unreported,https://nmrshiftdb.nmr.uni-koeln.de (molecule 10008745; spectrum 30133305; SDBS),,,,,,,"multiplicity, J, integration not given"

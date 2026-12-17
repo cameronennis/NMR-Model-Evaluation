@@ -1,0 +1,29 @@
+compound_id,name,smiles,cas,tier,group,solvent,source,notes
+C01,Ethyl acetate,CC(=O)OCC,141-78-6,1,common,,nmrshiftdb2,solvent unreported in database; 1H from teaching page
+C02,Toluene,Cc1ccccc1,108-88-3,1,common,,nmrshiftdb2,solvent unreported in database; no 1H predictions or J in entry
+C03,Anisole,COc1ccccc1,100-66-3,1,common,,nmrshiftdb2,solvent unreported; no 1H in nmrshiftdb2
+C04,Benzyl alcohol,OCc1ccccc1,100-51-6,1,common,,nmrshiftdb2,"exchangeable OH; 1H has 300 MHz, solvent unreported"
+C05,Acetophenone,CC(=O)c1ccccc1,98-86-2,1,common,,nmrshiftdb2,solvent unreported; no 1H in nmrshiftdb2
+C06,4-Methylacetophenone,CC(=O)c1ccc(C)cc1,122-00-9,1,common,,nmrshiftdb2,solvent unreported; no 1H in nmrshiftdb2
+C07,Ethyl benzoate,CCOC(=O)c1ccccc1,93-89-0,1,common,,nmrshiftdb2,solvent unreported; no 1H in nmrshiftdb2
+C08,Benzocaine,CCOC(=O)c1ccc(N)cc1,94-09-7,1,common,,not in nmrshiftdb2,"exchangeable NH2; NOT FOUND in nmrshiftdb2: CAS 94-09-7 and name 0 hits; formula C9H11NO2 (41 hits, all thumbnails checked) has only the meta isomer; structure search errored"
+C09,Acetaminophen,CC(=O)Nc1ccc(O)cc1,103-90-2,2,drug,DMSO-d6 (13C),nmrshiftdb2,"exchangeable NH/OH; 13C measured in DMSO-d6, unlike most of set; other record equals ACD exactly; no 1H"
+C10,Aspirin,CC(=O)Oc1ccccc1C(=O)O,50-78-2,2,drug,CDCl3 (13C),nmrshiftdb2,"exchangeable COOH; primary = Koln CDCl3 record (stored 3x, one independent measurement); ACD equals Mainz-1 record exactly on all 9 carbons, Speclib within 0.2 ppm of ACD except db5; carbonyls 7/8 unassigned (rank-matched); no 1H"
+C11,Ibuprofen,CC(C)Cc1ccc(cc1)C(C)C(=O)O,15687-27-1,2,drug,CDCl3 (13C),nmrshiftdb2,"racemic; exchangeable COOH; SDBS CDCl3 record, 2 entries exist and first used; a CSEARCH prediction column (spectrum 20250944) has db5/6 and 10/11, 12/13 swapped and is not in the benchmark; db4/7 near-degenerate; no 1H; 3 spectra (20250985, 60064014, 70151036) provenance unchecked"
+C12,Naproxen,COc1ccc2cc(ccc2c1)C(C)C(=O)O,22204-53-1,2,drug,,nmrshiftdb2,"stereo unspecified; SDBS record, solvent not stated; no 1H; HOSE off >3 ppm on 2 carbons"
+C13,Lidocaine,CCN(CC)CC(=O)Nc1c(C)cccc1C,137-58-6,2,drug,,not in nmrshiftdb2,"NOT FOUND: CAS 137-58-6 and name 0 hits; formula C14H22N2O 10 hits, none lidocaine"
+C14,Caffeine,Cn1cnc2c1c(=O)n(C)c(=O)n2C,58-08-2,2,drug,CDCl3,nmrshiftdb2,SDBS CDCl3 primary; db3/5 kept as published with measured_override using majority order; db10/11 split 2 vs 2 (rank-matched); BMRB excluded (referencing offset); 1H also in DMSO-d6 and D2O (peak notes)
+C15,Nicotinamide,NC(=O)c1cccnc1,98-92-0,2,drug,,nmrshiftdb2,"exchangeable NH2; Mainz record, solvent unreported; HOSE equals measured exactly; BMRB D2O offset several ppm"
+C16,Phenacetin,CCOc1ccc(NC(C)=O)cc1,62-44-2,2,drug,,nmrshiftdb2,"measured 13C only; no predictions, no 1H, no solvent"
+C17,Menthol,CC(C)C1CCC(C)CC1O,89-78-1,3,harder,CDCl3,nmrshiftdb2,"stereo unspecified; overlap; entry A 10008950 (flat, no stereo) used with dkfz CDCl3 record; unlabelled record 10038276 flips db9/10; BMRB 80128904 excluded (offset up to 6 ppm, C1/C8 order reversed); entry B 10026411 excluded (stereo (1R,2R,5R) per truncated name, differs from (-)-menthol (1R,2S,5R) as I recall, C-OH 68.1 vs ~71, likely a diastereomer, unverified); 1H from 20000700 (BMRB 1H tab disagrees with its own General view); HOSE trained on this data"
+C18,Camphor,CC1(C)C2CCC1(C)C(=O)C2,76-22-2,3,harder,CDCl3,nmrshiftdb2,"stereo unspecified; diastereotopic H; found via CAS 464-49-3 (76-22-2 gave 0 hits), enantiomer not stated (shifts same for enantiomers in achiral solvent); flat entry 20253146; ChiuZ CDCl3 175 MHz record used (matches 1H source); CSEARCH prediction 20258119 excluded (not a benchmark tool); 3 stereo variants not opened; db3/4 split 2 vs 2 (rank-matched)"
+C19,Carvone,CC1=CCC(CC1=O)C(C)=C,99-49-0,3,harder,CDCl3,nmrshiftdb2,stereo unspecified; entry 10008722 'CARVONE-RIGHT (D)' structure has no stereo; dkfz CDCl3 record used; BMRB 13C within ~0.6 ppm except C2 (+1.4); 1H partial (BMRB: 4 of 7 environments); ACD db3/4 near tie
+C20,Propranolol,CC(C)NCC(O)COc1cccc2ccccc12,525-66-6,3,harder,,nmrshiftdb2,"NO MEASURED DATA in nmrshiftdb2; predictions only from entry 60030232 (flat; ACD/HOSE column identity inferred from headers); stereo entry 60025561 has different HOSE on db5 (50.55 vs 43.1); formula search 32 hits, last 4 thumbnails of page 1 not examined; name/CAS searches 0; db19 S/D inconsistency between tables (S required by formula)"
+C21,Diphenhydramine,CN(C)CCOC(c1ccccc1)c1ccccc1,58-73-1,3,harder,,not in nmrshiftdb2,"NOT FOUND: CAS 58-73-1 and name 0 hits; formula C17H21NO 10 hits, none diphenhydramine"
+C22,Phenytoin,O=C1NC(=O)C(N1)(c1ccccc1)c1ccccc1,57-41-0,3,harder,unreported,nmrshiftdb2,"exchangeable NH; 13C only (ocmainz in-house 10060268); no predictions, no 1H; two phenyls collapsed to 7 environments"
+C23,2-Nitrotoluene,Cc1ccccc1[N+](=O)[O-],88-72-2,iso,isomer_nitrotoluene,CDCl3 (13C),nmrshiftdb2,13C dkfz CDCl3 used (ocmainz record differs <=0.2); no ACD/HOSE in entry; 1H SDBS conditions unreported
+C24,3-Nitrotoluene,Cc1cccc(c1)[N+](=O)[O-],99-08-1,iso,isomer_nitrotoluene,unreported,nmrshiftdb2,13C record 20084696 source unreadable; no ACD/HOSE; 1H SDBS conditions unreported
+C25,4-Nitrotoluene,Cc1ccc(cc1)[N+](=O)[O-],99-99-0,iso,isomer_nitrotoluene,CDCl3 (13C),nmrshiftdb2,"13C dkfz CDCl3 used; db1/4 near-degenerate, order differs across records; no ACD/HOSE; 1H SDBS (db5/6 H blank because symmetric)"
+C26,2-Methylpyridine,Cc1ccccn1,109-06-8,iso,isomer_picoline,CDCl3 (13C),nmrshiftdb2,13C dkfz CDCl3 used; ocmainz C2 is 1.8 ppm lower; no 1H
+C27,3-Methylpyridine,Cc1cccnc1,108-99-6,iso,isomer_picoline,unreported,nmrshiftdb2,13C record source unreadable; HOSE equals measured on all 6 carbons (leakage); 1H SDBS
+C28,4-Methylpyridine,Cc1ccncc1,108-89-4,iso,isomer_picoline,unreported,nmrshiftdb2,"13C dkfz record 10014220 (ID by elimination, solvent unreadable); 1H SDBS"
