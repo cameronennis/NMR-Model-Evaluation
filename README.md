@@ -1,6 +1,12 @@
 # NMR prediction evaluation
 
-Benchmark of NMR chemical shift predictors (currently ACD/Labs and the nmrshiftdb2 HOSE-code predictor) against measured shifts for 28 small molecules, with a focus on how reliable the comparison is: per-compound scoring with bootstrapping uncertainty. Focus on 13C, 1H left aside.
+Benchmark of NMR chemical shift predictors (currently ACD/Labs and the nmrshiftdb2 HOSE-code predictor) against measured shifts for 28 small molecules, with a focus on how reliable the comparison is: per-compound scoring with bootstrapping uncertainty. Focus on 13C, 1H left aside. A few figures generated from this base data set, highlighting performance comparisons between ACD and NMRShiftDB's HOSE:
+
+<img width="1047" height="1123" alt="4_acd_vs_hose_abs_error" src="https://github.com/user-attachments/assets/b3a45fb4-9162-44f9-bfc4-6278f9349fee" />
+<img width="2023" height="823" alt="2_bias_vs_measured" src="https://github.com/user-attachments/assets/c777bd85-7cc0-47e6-aad6-2eac6a0f38fb" />
+<img width="1937" height="1023" alt="1_pred_vs_measured" src="https://github.com/user-attachments/assets/3a8c05e1-ef74-4912-a023-8a8281b63a2f" />
+<img width="1063" height="823" alt="3_compound_C12_mae" src="https://github.com/user-attachments/assets/66b11f9c-5de0-4418-bf9f-9dce5bc6dced" />
+<img width="1063" height="823" alt="3_compound_C14_mae" src="https://github.com/user-attachments/assets/6a0ebf3f-3ae0-4e70-a9d3-8d042693bcbe" />
 
 ## Quick start
 
